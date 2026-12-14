@@ -2,7 +2,7 @@
 
 برای هر برنامه یک **Issue** باز کنید. هر بار که کاری شروع می‌شود، تغییری می‌دهید، آزمونی اجرا می‌کنید یا به مانع می‌رسید، یک نظر تازه زیر همان Issue بگذارید. این صفحه عمومی است. نام حساب GitHub و زمان ارسال هم دیده می‌شود.
 
-[شروع یک برنامه](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/issues/new?template=01-readiness.yml) · [فهرست برنامه‌ها](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/issues) · [الگوی ثبت گام](STEP.md) · [متن آماده برای GPT](TEAM-PROMPT.txt)
+[شروع یک برنامه](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/issues/new?template=01-readiness.yml) · [قالب متنی جایگزین](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/issues/new?template=02-readiness.md) · [فهرست برنامه‌ها](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/issues) · [الگوی ثبت گام](STEP.md) · [متن آماده برای GPT](TEAM-PROMPT.txt)
 
 ## روش کار
 

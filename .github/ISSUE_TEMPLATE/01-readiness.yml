@@ -1,0 +1,33 @@
+name: "پیگیری آمادگی یک برنامه"
+description: "برای هر کد یک Issue بسازید و هر گام را در یک نظر تازه ثبت کنید."
+title: "APP-"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **این صفحه عمومی است.** عنوان را فقط با کد تصادفی کامل کنید. نام برنامه یا افراد، نسخه، پیوند، فایل یا شرح فنی ننویسید.
+        پس از ایجاد، برای هر تغییر یک نظر طبق [الگوی ثبت گام](https://github.com/Jafari-Mohammadreza/app-readiness-tracker/blob/main/STEP.md) اضافه کنید.
+  - type: dropdown
+    id: track
+    attributes:
+      label: "مسیر شروع"
+      options:
+        - "P0 · شناسنامه"
+        - "P1 · ساخت"
+        - "P2 · اجرا"
+        - "P3 · تجربهٔ کاربر"
+        - "P4 · کارهای پس‌زمینه"
+        - "P5 · پایش"
+        - "P6 · آزمون"
+        - "P7 · تحویل"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "بازبینی قبل از ثبت"
+      options:
+        - label: "این کد تکراری نیست و عنوان تنها کد تصادفی دارد."
+          required: true
+        - label: "هیچ اطلاعات داخلی یا پیوست در این صفحه قرار نداده‌ام."
+          required: true
